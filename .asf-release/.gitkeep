@@ -15,5 +15,8 @@
 # specific language governing permissions and limitations
 # under the License.
 
-# Empty for the release audit workflow.
-# The `license-config` is required even if there are no custom configs
+# ---
+# This directory is used as apart of the release process.
+# Package tarballs will be generated in stored temporarily
+# within this directory and should not be commited to repo.
+# ---

@@ -28,3 +28,7 @@ Thumbs.db
 *.user
 
 node_modules
+
+# ASF release workspace
+.asf-release/
+!.asf-release/.gitkeep
